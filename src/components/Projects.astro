@@ -3,11 +3,13 @@ import { projects } from "../data/content";
 ---
 
 <section id="projects" aria-labelledby="projects-title">
-  <p class="eyebrow">02 / SMALL TOOLS &amp; EXPERIMENTS</p><h2
-    id="projects-title"
-  >
-    Built to explore. Made to work.
-  </h2>
+  <div class="section-top">
+    <p class="eyebrow">02 / SMALL TOOLS &amp; EXPERIMENTS</p><a
+      href="https://code-city.borispion.workers.dev/"
+      >Explore Code City <span aria-hidden="true">↗</span></a
+    >
+  </div>
+  <h2 id="projects-title">Built to explore. Made to work.</h2>
   <div class="project-grid">
     {
       projects.map((project) => (

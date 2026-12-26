@@ -231,7 +231,11 @@ section:not(.hero) {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
+  gap: 6px 12px;
+  margin-bottom: 17px;
+}
+.section-top > .eyebrow {
+  margin-bottom: 0;
 }
 .section-top > a {
   font-size: 12px;
